@@ -67,6 +67,10 @@
   <remove-project name="vendor_pixel-style" />
   <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="hiruos" />
 
+  <remove-project name="bootable_recovery" />
+  <project path="bootable/recovery" name="android_bootable_recovery" remote="hiruos" groups="pdk" />
+  <project path="vendor/evolution-priv" name="android_vendor_evolution-priv" remote="hiruos" />
+
   <!-- vendor/gms: o repo HiruOS/android_vendor_gms existe na org, mas sem
        codigo GApps (proprietario, nao hospedado). Por isso vendor/gms segue
        vindo da origem Evolution-X neste manifest. -->
